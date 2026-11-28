@@ -10,6 +10,8 @@
 
 🏢 Kaiiddo & LucidexAi &nbsp;·&nbsp; 📍 Rajkot, India &nbsp;·&nbsp; ✅ Available for projects
 
+![Profile Views](https://komarev.com/ghpvc/?username=XKaiiddo&color=0e75b6&style=flat)
+
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xkaiiddo)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/kaiiddo)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kaiiddo-portfolio.vercel.app/)
@@ -60,7 +62,7 @@ I build things people actually use — Telegram bots and panels, web and mobile 
 <div align="center">
 
 ![XKaiiddo's GitHub stats](https://github-readme-stats.vercel.app/api?username=XKaiiddo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=XKaiiddo&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=XKaiiddo&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -113,6 +115,8 @@ I build things people actually use — Telegram bots and panels, web and mobile 
 ---
 
 <div align="center">
+
+![Joke Card](https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder)
 
 *Built by Aryan Rathod — Kaiiddo & LucidexAi*
 
