@@ -4,11 +4,16 @@
 
 # Aryan Rathod
 
-**@Yuttto · Computer Engineering Student · Web & App Developer · Telegram Bot Creator · AI/ML & Cybersecurity**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Telegram+Bot+Creator;AI+%2F+ML+Developer;Cybersecurity+Researcher;Web+%26+App+Developer)](https://git.io/typing-svg)
+
+**@Yuttto · Computer Engineering Student**
 
 🏢 Kaiiddo & LucidexAi &nbsp;·&nbsp; 📍 Rajkot, India &nbsp;·&nbsp; ✅ Available for projects
 
-[🌐 Portfolio](https://kaiiddo-portfolio.vercel.app/) &nbsp;·&nbsp; [💬 Telegram](https://t.me/xkaiiddo) &nbsp;·&nbsp; [🤗 Hugging Face](https://huggingface.co/kaiiddo) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/XKaiiddo)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xkaiiddo)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/kaiiddo)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kaiiddo-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XKaiiddo)
 
 </div>
 
@@ -20,7 +25,17 @@ I build things people actually use — Telegram bots and panels, web and mobile 
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,html,css,tailwind,vite,git,github,linux,pytorch&theme=dark)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 🎯 What I Do
 
 | Skill | What it means |
 |---|---|
@@ -37,6 +52,17 @@ I build things people actually use — Telegram bots and panels, web and mobile 
 | **Reverse Engineering** | Taking apps and systems apart to understand how they work inside |
 | **SEO Master** | Search, ranking and visibility, so good work is actually found |
 | **Cracker** | Security testing and research, focused on finding weak points |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![XKaiiddo's GitHub stats](https://github-readme-stats.vercel.app/api?username=XKaiiddo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=XKaiiddo&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
